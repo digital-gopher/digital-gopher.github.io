@@ -372,6 +372,18 @@
         "yearInstalled": 2026,
         "district": 14,
         "category": "history"
+      },
+      "dagobert_01": {
+        "coordinates": { "lat": 47.5066444524567, "lng": 19.02427645833947 },
+        "yearInstalled": 2026,
+        "district": 2,
+        "category": "cartoon"
+      },
+      "ugro_beka_01": {
+        "coordinates": { "lat": 47.50758181476782, "lng": 19.039475862852697 },
+        "yearInstalled": 2026,
+        "district": 1,
+        "category": "popculture"
       }
     }
   },
@@ -645,6 +657,7 @@
       "rijeka_leo_01": {
         "coordinates": { "lat": 45.332140171695045, "lng": 14.455565435863917 },
         "yearInstalled": 2024,
+        "isDamaged": true,
         "district": 0,
         "category": "cartoon"
       },
